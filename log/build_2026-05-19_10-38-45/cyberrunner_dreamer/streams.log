@@ -1,0 +1,28 @@
+[0.353s] Invoking command in '/home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer': CONDA_PROMPT_MODIFIER=(cyberrunner_ros) PYTHONPATH=/home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer/prefix_override:/home/tbt589/micromamba/envs/cyberrunner_ros/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/lib/python3.11/site-packages:${PYTHONPATH} /home/tbt589/micromamba/envs/cyberrunner_ros/bin/python3.11 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer/build --no-deps symlink_data
+[0.490s] running develop
+[0.568s] running egg_info
+[0.568s] creating cyberrunner_dreamer.egg-info
+[0.568s] writing cyberrunner_dreamer.egg-info/PKG-INFO
+[0.568s] writing dependency_links to cyberrunner_dreamer.egg-info/dependency_links.txt
+[0.568s] writing entry points to cyberrunner_dreamer.egg-info/entry_points.txt
+[0.568s] writing requirements to cyberrunner_dreamer.egg-info/requires.txt
+[0.568s] writing top-level names to cyberrunner_dreamer.egg-info/top_level.txt
+[0.569s] writing manifest file 'cyberrunner_dreamer.egg-info/SOURCES.txt'
+[0.569s] reading manifest file 'cyberrunner_dreamer.egg-info/SOURCES.txt'
+[0.570s] writing manifest file 'cyberrunner_dreamer.egg-info/SOURCES.txt'
+[0.570s] running build_ext
+[0.571s] Creating /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/lib/python3.11/site-packages/cyberrunner-dreamer.egg-link (link to .)
+[0.571s] Installing eval script to /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/lib/cyberrunner_dreamer
+[0.571s] Installing test script to /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/lib/cyberrunner_dreamer
+[0.571s] Installing train script to /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/lib/cyberrunner_dreamer
+[0.571s] Installing train_parallel script to /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/lib/cyberrunner_dreamer
+[0.572s] 
+[0.572s] Installed /home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer
+[0.572s] running symlink_data
+[0.572s] creating /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/share/ament_index
+[0.572s] creating /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/share/ament_index/resource_index
+[0.572s] creating /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/share/ament_index/resource_index/packages
+[0.572s] symbolically linking /home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer/resource/cyberrunner_dreamer -> /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/share/ament_index/resource_index/packages
+[0.572s] symbolically linking /home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer/package.xml -> /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/share/cyberrunner_dreamer
+[0.572s] symbolically linking /home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer/data/path_0002_hard.pkl -> /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/share/cyberrunner_dreamer
+[0.592s] Invoked command in '/home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer' returned '0': CONDA_PROMPT_MODIFIER=(cyberrunner_ros) PYTHONPATH=/home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer/prefix_override:/home/tbt589/micromamba/envs/cyberrunner_ros/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/lib/python3.11/site-packages:${PYTHONPATH} /home/tbt589/micromamba/envs/cyberrunner_ros/bin/python3.11 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer/build --no-deps symlink_data

@@ -1,0 +1,79 @@
+[0.008s] Invoking command in '/home/tbt589/cyberrunner_local_ws/build/cyberrunner_interfaces': CMAKE_PREFIX_PATH=/home/tbt589/micromamba/envs/cyberrunner_ros CONDA_PROMPT_MODIFIER=(cyberrunner_ros) /home/tbt589/micromamba/envs/cyberrunner_ros/bin/cmake /home/tbt589/cyberrunner_local_ws/src/cyberrunner/cyberrunner_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces
+[0.330s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.330s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.330s]   CMake.
+[0.330s] 
+[0.330s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.330s]   to tell CMake that the project requires at least <min> but has been updated
+[0.331s]   to work with policies introduced by <max> or earlier.
+[0.331s] 
+[0.331s] 
+[0.375s] -- The C compiler identification is GNU 13.3.0
+[0.434s] -- The CXX compiler identification is GNU 13.3.0
+[0.445s] -- Detecting C compiler ABI info
+[0.526s] -- Detecting C compiler ABI info - done
+[0.547s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.547s] -- Detecting C compile features
+[0.547s] -- Detecting C compile features - done
+[0.563s] -- Detecting CXX compiler ABI info
+[0.644s] -- Detecting CXX compiler ABI info - done
+[0.666s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.666s] -- Detecting CXX compile features
+[0.667s] -- Detecting CXX compile features - done
+[0.685s] -- Found ament_cmake: 1.3.12 (/home/tbt589/micromamba/envs/cyberrunner_ros/share/ament_cmake/cmake)
+[0.836s] -- Found Python3: /home/tbt589/micromamba/envs/cyberrunner_ros/bin/python3 (found version "3.11.15") found components: Interpreter
+[0.886s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.935s] -- Found rosidl_default_generators: 1.2.0 (/home/tbt589/micromamba/envs/cyberrunner_ros/share/rosidl_default_generators/cmake)
+[0.940s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.951s] -- Found rosidl_adapter: 3.1.6 (/home/tbt589/micromamba/envs/cyberrunner_ros/share/rosidl_adapter/cmake)
+[0.993s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.025s] -- Found sensor_msgs: 4.9.0 (/home/tbt589/micromamba/envs/cyberrunner_ros/share/sensor_msgs/cmake)
+[1.598s] -- Found ament_cmake_ros: 0.10.0 (/home/tbt589/micromamba/envs/cyberrunner_ros/share/ament_cmake_ros/cmake)
+[2.191s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.984s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.989s] -- Found python_cmake_module: 0.10.0 (/home/tbt589/micromamba/envs/cyberrunner_ros/share/python_cmake_module/cmake)
+[2.990s] CMake Warning (dev) at /home/tbt589/micromamba/envs/cyberrunner_ros/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[2.990s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[2.990s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[2.990s]   the cmake_policy command to set the policy and suppress this warning.
+[2.990s] 
+[2.990s] Call Stack (most recent call first):
+[2.990s]   /home/tbt589/micromamba/envs/cyberrunner_ros/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:33 (find_package)
+[2.991s]   /home/tbt589/micromamba/envs/cyberrunner_ros/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.991s]   /home/tbt589/micromamba/envs/cyberrunner_ros/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.991s]   CMakeLists.txt:26 (rosidl_generate_interfaces)
+[2.991s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.991s] 
+[3.016s] -- Found PythonInterp: /home/tbt589/micromamba/envs/cyberrunner_ros/bin/python3 (found suitable version "3.11.15", minimum required is "3.6")
+[3.017s] CMake Warning (dev) at /home/tbt589/micromamba/envs/cyberrunner_ros/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[3.017s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[3.017s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[3.017s]   the cmake_policy command to set the policy and suppress this warning.
+[3.017s] 
+[3.017s] Call Stack (most recent call first):
+[3.017s]   /home/tbt589/micromamba/envs/cyberrunner_ros/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:33 (find_package)
+[3.017s]   /home/tbt589/micromamba/envs/cyberrunner_ros/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[3.017s]   /home/tbt589/micromamba/envs/cyberrunner_ros/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[3.018s]   CMakeLists.txt:26 (rosidl_generate_interfaces)
+[3.018s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.018s] 
+[3.022s] -- Found PythonLibs: /home/tbt589/micromamba/envs/cyberrunner_ros/lib/libpython3.11.so (found suitable version "3.11.15", minimum required is "3.5")
+[3.023s] -- Using PYTHON_EXECUTABLE: /home/tbt589/micromamba/envs/cyberrunner_ros/bin/python3
+[3.023s] -- Using PYTHON_INCLUDE_DIRS: /home/tbt589/micromamba/envs/cyberrunner_ros/include/python3.11
+[3.023s] -- Using PYTHON_LIBRARIES: /home/tbt589/micromamba/envs/cyberrunner_ros/lib/libpython3.11.so
+[3.049s] -- Found PythonExtra: .so
+[5.897s] CMake Error at /home/tbt589/micromamba/envs/cyberrunner_ros/share/cmake-4.3/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
+[5.897s]   Could NOT find Python (missing: Python_EXECUTABLE Python_INCLUDE_DIRS
+[5.897s]   Python_LIBRARIES Python_NumPy_INCLUDE_DIRS Interpreter Development NumPy
+[5.897s]   Development.Module Development.Embed)
+[5.897s] Call Stack (most recent call first):
+[5.897s]   /home/tbt589/micromamba/envs/cyberrunner_ros/share/cmake-4.3/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
+[5.897s]   /home/tbt589/micromamba/envs/cyberrunner_ros/share/cmake-4.3/Modules/FindPython.cmake:742 (find_package_handle_standard_args)
+[5.897s]   /home/tbt589/micromamba/envs/cyberrunner_ros/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:34 (find_package)
+[5.897s]   /home/tbt589/micromamba/envs/cyberrunner_ros/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[5.898s]   /home/tbt589/micromamba/envs/cyberrunner_ros/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[5.898s]   CMakeLists.txt:26 (rosidl_generate_interfaces)
+[5.898s] 
+[5.898s] 
+[5.898s] -- Configuring incomplete, errors occurred!
+[5.907s] Invoked command in '/home/tbt589/cyberrunner_local_ws/build/cyberrunner_interfaces' returned '1': CMAKE_PREFIX_PATH=/home/tbt589/micromamba/envs/cyberrunner_ros CONDA_PROMPT_MODIFIER=(cyberrunner_ros) /home/tbt589/micromamba/envs/cyberrunner_ros/bin/cmake /home/tbt589/cyberrunner_local_ws/src/cyberrunner/cyberrunner_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces

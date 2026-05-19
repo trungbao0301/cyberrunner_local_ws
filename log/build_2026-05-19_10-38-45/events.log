@@ -1,0 +1,43 @@
+[0.000000] (-) TimerEvent: {}
+[0.000171] (-) JobUnselected: {'identifier': 'cyberrunner_camera'}
+[0.000193] (-) JobUnselected: {'identifier': 'cyberrunner_dynamixel'}
+[0.000207] (-) JobUnselected: {'identifier': 'cyberrunner_interfaces'}
+[0.000218] (-) JobUnselected: {'identifier': 'cyberrunner_state_estimation'}
+[0.000232] (cyberrunner_dreamer) JobQueued: {'identifier': 'cyberrunner_dreamer', 'dependencies': OrderedDict([('cyberrunner_interfaces', '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces')])}
+[0.000552] (cyberrunner_dreamer) JobStarted: {'identifier': 'cyberrunner_dreamer'}
+[0.099880] (-) TimerEvent: {}
+[0.200085] (-) TimerEvent: {}
+[0.300319] (-) TimerEvent: {}
+[0.352908] (cyberrunner_dreamer) Command: {'cmd': ['/home/tbt589/micromamba/envs/cyberrunner_ros/bin/python3.11', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer/build', '--no-deps', 'symlink_data'], 'cwd': '/home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer', 'env': {'CONDA_PROMPT_MODIFIER': '(cyberrunner_ros)', 'USER': 'tbt589', 'SSH_CLIENT': '10.145.4.251 43298 22', 'XDG_SESSION_TYPE': 'tty', 'ROS_ETC_DIR': '/home/tbt589/micromamba/envs/cyberrunner_ros/etc/ros', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces/lib', 'HOME': '/home/tbt589', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/tbt589', 'ROS_PYTHON_VERSION': '3', 'LC_CTYPE': 'C.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1360957298/bus', 'COLCON_PREFIX_PATH': '/home/tbt589/cyberrunner_local_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'tbt589', '_': '/home/tbt589/micromamba/envs/cyberrunner_ros/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '5858', 'ROS_LOCALHOST_ONLY': '0', 'ROS_OS_OVERRIDE': 'conda:linux', 'CUDADIR': '/usr/local/cuda', 'PATH': '/home/tbt589/bin:/home/tbt589/micromamba/envs/cyberrunner_ros/bin:/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/local/cuda/bin:/opt/puppetlabs/bin', 'XDG_RUNTIME_DIR': '/run/user/1360957298', 'LANG': 'en_US.UTF-8', 'XML_CATALOG_FILES': 'file:///home/tbt589/micromamba/envs/cyberrunner_ros/etc/xml/catalog file:///etc/xml/catalog', 'GSETTINGS_SCHEMA_DIR': '/home/tbt589/micromamba/envs/cyberrunner_ros/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces:/home/tbt589/micromamba/envs/cyberrunner_ros', 'SHELL': '/bin/bash', 'CONDA_DEFAULT_ENV': 'cyberrunner_ros', 'MAMBA_EXE': '/home/tbt589/bin/micromamba', 'PWD': '/home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer', 'LC_ALL': 'C.UTF-8', 'SSH_CONNECTION': '10.145.4.251 43298 10.157.146.38 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer/prefix_override:/home/tbt589/micromamba/envs/cyberrunner_ros/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/lib/python3.11/site-packages:/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces/lib/python3.11/site-packages:/home/tbt589/micromamba/envs/cyberrunner_ros/lib/python311/site-packages:/home/tbt589/micromamba/envs/cyberrunner_ros/lib/python3.11/site-packages', 'CONDA_PREFIX': '/home/tbt589/micromamba/envs/cyberrunner_ros', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'COLCON': '1', 'MANPATH': ':/opt/puppetlabs/puppet/share/man', 'CMAKE_PREFIX_PATH': '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces'}, 'shell': False}
+[0.400458] (-) TimerEvent: {}
+[0.490500] (cyberrunner_dreamer) StdoutLine: {'line': b'running develop\n'}
+[0.500574] (-) TimerEvent: {}
+[0.567846] (cyberrunner_dreamer) StdoutLine: {'line': b'running egg_info\n'}
+[0.568361] (cyberrunner_dreamer) StdoutLine: {'line': b'creating cyberrunner_dreamer.egg-info\n'}
+[0.568482] (cyberrunner_dreamer) StdoutLine: {'line': b'writing cyberrunner_dreamer.egg-info/PKG-INFO\n'}
+[0.568692] (cyberrunner_dreamer) StdoutLine: {'line': b'writing dependency_links to cyberrunner_dreamer.egg-info/dependency_links.txt\n'}
+[0.568774] (cyberrunner_dreamer) StdoutLine: {'line': b'writing entry points to cyberrunner_dreamer.egg-info/entry_points.txt\n'}
+[0.568859] (cyberrunner_dreamer) StdoutLine: {'line': b'writing requirements to cyberrunner_dreamer.egg-info/requires.txt\n'}
+[0.568937] (cyberrunner_dreamer) StdoutLine: {'line': b'writing top-level names to cyberrunner_dreamer.egg-info/top_level.txt\n'}
+[0.569009] (cyberrunner_dreamer) StdoutLine: {'line': b"writing manifest file 'cyberrunner_dreamer.egg-info/SOURCES.txt'\n"}
+[0.569672] (cyberrunner_dreamer) StdoutLine: {'line': b"reading manifest file 'cyberrunner_dreamer.egg-info/SOURCES.txt'\n"}
+[0.570071] (cyberrunner_dreamer) StdoutLine: {'line': b"writing manifest file 'cyberrunner_dreamer.egg-info/SOURCES.txt'\n"}
+[0.570925] (cyberrunner_dreamer) StdoutLine: {'line': b'running build_ext\n'}
+[0.571000] (cyberrunner_dreamer) StdoutLine: {'line': b'Creating /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/lib/python3.11/site-packages/cyberrunner-dreamer.egg-link (link to .)\n'}
+[0.571383] (cyberrunner_dreamer) StdoutLine: {'line': b'Installing eval script to /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/lib/cyberrunner_dreamer\n'}
+[0.571531] (cyberrunner_dreamer) StdoutLine: {'line': b'Installing test script to /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/lib/cyberrunner_dreamer\n'}
+[0.571663] (cyberrunner_dreamer) StdoutLine: {'line': b'Installing train script to /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/lib/cyberrunner_dreamer\n'}
+[0.571805] (cyberrunner_dreamer) StdoutLine: {'line': b'Installing train_parallel script to /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/lib/cyberrunner_dreamer\n'}
+[0.572037] (cyberrunner_dreamer) StdoutLine: {'line': b'\n'}
+[0.572240] (cyberrunner_dreamer) StdoutLine: {'line': b'Installed /home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer\n'}
+[0.572325] (cyberrunner_dreamer) StdoutLine: {'line': b'running symlink_data\n'}
+[0.572403] (cyberrunner_dreamer) StdoutLine: {'line': b'creating /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/share/ament_index\n'}
+[0.572483] (cyberrunner_dreamer) StdoutLine: {'line': b'creating /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/share/ament_index/resource_index\n'}
+[0.572562] (cyberrunner_dreamer) StdoutLine: {'line': b'creating /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/share/ament_index/resource_index/packages\n'}
+[0.572640] (cyberrunner_dreamer) StdoutLine: {'line': b'symbolically linking /home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer/resource/cyberrunner_dreamer -> /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/share/ament_index/resource_index/packages\n'}
+[0.572724] (cyberrunner_dreamer) StdoutLine: {'line': b'symbolically linking /home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer/package.xml -> /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/share/cyberrunner_dreamer\n'}
+[0.572854] (cyberrunner_dreamer) StdoutLine: {'line': b'symbolically linking /home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer/data/path_0002_hard.pkl -> /home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer/share/cyberrunner_dreamer\n'}
+[0.591888] (cyberrunner_dreamer) CommandEnded: {'returncode': 0}
+[0.600662] (-) TimerEvent: {}
+[0.608175] (cyberrunner_dreamer) JobEnded: {'identifier': 'cyberrunner_dreamer', 'rc': 0}
+[0.609226] (-) EventReactorShutdown: {}

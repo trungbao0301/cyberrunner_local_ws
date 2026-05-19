@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/tbt589/cyberrunner_local_ws/build/cyberrunner_interfaces/rosidl_generator_py/cyberrunner_interfaces/cyberrunner_interfaces_s__rosidl_typesupport_c.cpython-311-x86_64-linux-gnu.so" "TARGETS" "cyberrunner_interfaces__rosidl_typesupport_c__pyext" "DESTINATION" "lib/python3.11/site-packages/cyberrunner_interfaces")

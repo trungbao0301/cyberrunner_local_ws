@@ -1,0 +1,290 @@
+[0.091s] colcon DEBUG Command line arguments: ['/home/tbt589/micromamba/envs/cyberrunner_ros/bin/colcon', 'build', '--packages-select', 'cyberrunner_interfaces', 'cyberrunner_dreamer', '--symlink-install']
+[0.091s] colcon DEBUG Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=256, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['cyberrunner_interfaces', 'cyberrunner_dreamer'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x70a8fe149f50>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x70a8fe2e3490>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x70a8fe2e3490>>)
+[0.117s] colcon.colcon_core.package_discovery Level 1 discover_packages(colcon_meta) check parameters
+[0.117s] colcon.colcon_core.package_discovery Level 1 discover_packages(recursive) check parameters
+[0.117s] colcon.colcon_core.package_discovery Level 1 discover_packages(ignore) check parameters
+[0.117s] colcon.colcon_core.package_discovery Level 1 discover_packages(path) check parameters
+[0.117s] colcon.colcon_core.package_discovery Level 1 discover_packages(colcon_meta) discover
+[0.118s] colcon.colcon_core.package_discovery Level 1 discover_packages(recursive) discover
+[0.118s] colcon.colcon_core.package_discovery INFO Crawling recursively for packages in '/home/tbt589/cyberrunner_local_ws'
+[0.118s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.118s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'ignore'
+[0.118s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'ignore_ament_install'
+[0.118s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['colcon_pkg']
+[0.118s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'colcon_pkg'
+[0.118s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['colcon_meta']
+[0.118s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'colcon_meta'
+[0.118s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['ros']
+[0.118s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'ros'
+[0.140s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['cmake', 'python']
+[0.140s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'cmake'
+[0.140s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'python'
+[0.140s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['python_setup_py']
+[0.140s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'python_setup_py'
+[0.140s] colcon.colcon_core.package_identification Level 1 _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.140s] colcon.colcon_core.package_identification Level 1 _identify(build) by extension 'ignore'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(build) ignored
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(install) by extension 'ignore'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(install) ignored
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(log) by extension 'ignore'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(log) ignored
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'ignore'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'ignore_ament_install'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['colcon_pkg']
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'colcon_pkg'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['colcon_meta']
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'colcon_meta'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['ros']
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'ros'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['cmake', 'python']
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'cmake'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'python'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['python_setup_py']
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'python_setup_py'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extension 'ignore'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extension 'ignore_ament_install'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extensions ['colcon_pkg']
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extension 'colcon_pkg'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extensions ['colcon_meta']
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extension 'colcon_meta'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extensions ['ros']
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extension 'ros'
+[0.141s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extensions ['cmake', 'python']
+[0.142s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extension 'cmake'
+[0.142s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extension 'python'
+[0.142s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extensions ['python_setup_py']
+[0.142s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner) by extension 'python_setup_py'
+[0.142s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_camera) by extensions ['ignore', 'ignore_ament_install']
+[0.142s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_camera) by extension 'ignore'
+[0.142s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_camera) by extension 'ignore_ament_install'
+[0.142s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_camera) by extensions ['colcon_pkg']
+[0.142s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_camera) by extension 'colcon_pkg'
+[0.142s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_camera) by extensions ['colcon_meta']
+[0.142s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_camera) by extension 'colcon_meta'
+[0.142s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_camera) by extensions ['ros']
+[0.142s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_camera) by extension 'ros'
+[0.144s] colcon.colcon_core.package_identification DEBUG Package 'src/cyberrunner/cyberrunner_camera' with type 'ros.ament_cmake' and name 'cyberrunner_camera'
+[0.144s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dreamer) by extensions ['ignore', 'ignore_ament_install']
+[0.144s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dreamer) by extension 'ignore'
+[0.144s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dreamer) by extension 'ignore_ament_install'
+[0.144s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dreamer) by extensions ['colcon_pkg']
+[0.144s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dreamer) by extension 'colcon_pkg'
+[0.144s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dreamer) by extensions ['colcon_meta']
+[0.144s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dreamer) by extension 'colcon_meta'
+[0.144s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dreamer) by extensions ['ros']
+[0.144s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dreamer) by extension 'ros'
+[0.144s] colcon.colcon_core.package_identification DEBUG Package 'src/cyberrunner/cyberrunner_dreamer' with type 'ros.ament_python' and name 'cyberrunner_dreamer'
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dynamixel) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dynamixel) by extension 'ignore'
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dynamixel) by extension 'ignore_ament_install'
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dynamixel) by extensions ['colcon_pkg']
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dynamixel) by extension 'colcon_pkg'
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dynamixel) by extensions ['colcon_meta']
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dynamixel) by extension 'colcon_meta'
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dynamixel) by extensions ['ros']
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_dynamixel) by extension 'ros'
+[0.145s] colcon.colcon_core.package_identification DEBUG Package 'src/cyberrunner/cyberrunner_dynamixel' with type 'ros.ament_cmake' and name 'cyberrunner_dynamixel'
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_interfaces) by extension 'ignore'
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_interfaces) by extension 'ignore_ament_install'
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_interfaces) by extensions ['colcon_pkg']
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_interfaces) by extension 'colcon_pkg'
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_interfaces) by extensions ['colcon_meta']
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_interfaces) by extension 'colcon_meta'
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_interfaces) by extensions ['ros']
+[0.145s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_interfaces) by extension 'ros'
+[0.146s] colcon.colcon_core.package_identification DEBUG Package 'src/cyberrunner/cyberrunner_interfaces' with type 'ros.ament_cmake' and name 'cyberrunner_interfaces'
+[0.146s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_state_estimation) by extensions ['ignore', 'ignore_ament_install']
+[0.146s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_state_estimation) by extension 'ignore'
+[0.146s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_state_estimation) by extension 'ignore_ament_install'
+[0.146s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_state_estimation) by extensions ['colcon_pkg']
+[0.146s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_state_estimation) by extension 'colcon_pkg'
+[0.146s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_state_estimation) by extensions ['colcon_meta']
+[0.146s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_state_estimation) by extension 'colcon_meta'
+[0.146s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_state_estimation) by extensions ['ros']
+[0.146s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/cyberrunner_state_estimation) by extension 'ros'
+[0.147s] colcon.colcon_core.package_identification DEBUG Package 'src/cyberrunner/cyberrunner_state_estimation' with type 'ros.ament_python' and name 'cyberrunner_state_estimation'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extension 'ignore'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extension 'ignore_ament_install'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extensions ['colcon_pkg']
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extension 'colcon_pkg'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extensions ['colcon_meta']
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extension 'colcon_meta'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extensions ['ros']
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extension 'ros'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extensions ['cmake', 'python']
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extension 'cmake'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extension 'python'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extensions ['python_setup_py']
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs) by extension 'python_setup_py'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extensions ['ignore', 'ignore_ament_install']
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extension 'ignore'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extension 'ignore_ament_install'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extensions ['colcon_pkg']
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extension 'colcon_pkg'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extensions ['colcon_meta']
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extension 'colcon_meta'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extensions ['ros']
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extension 'ros'
+[0.147s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extensions ['cmake', 'python']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extension 'cmake'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extension 'python'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extensions ['python_setup_py']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets) by extension 'python_setup_py'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extension 'ignore'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extension 'ignore_ament_install'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extensions ['colcon_pkg']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extension 'colcon_pkg'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extensions ['colcon_meta']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extension 'colcon_meta'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extensions ['ros']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extension 'ros'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extensions ['cmake', 'python']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extension 'cmake'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extension 'python'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extensions ['python_setup_py']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/camera) by extension 'python_setup_py'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extension 'ignore'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extension 'ignore_ament_install'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extensions ['colcon_pkg']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extension 'colcon_pkg'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extensions ['colcon_meta']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extension 'colcon_meta'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extensions ['ros']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extension 'ros'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extensions ['cmake', 'python']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extension 'cmake'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extension 'python'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extensions ['python_setup_py']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/motors) by extension 'python_setup_py'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extension 'ignore'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extension 'ignore_ament_install'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extensions ['colcon_pkg']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extension 'colcon_pkg'
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extensions ['colcon_meta']
+[0.148s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extension 'colcon_meta'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extensions ['ros']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extension 'ros'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extensions ['cmake', 'python']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extension 'cmake'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extension 'python'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extensions ['python_setup_py']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload) by extension 'python_setup_py'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extension 'ignore'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extension 'ignore_ament_install'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extensions ['colcon_pkg']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extension 'colcon_pkg'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extensions ['colcon_meta']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extension 'colcon_meta'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extensions ['ros']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extension 'ros'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extensions ['cmake', 'python']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extension 'cmake'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extension 'python'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extensions ['python_setup_py']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/assets/reload/arduino) by extension 'python_setup_py'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extension 'ignore'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extension 'ignore_ament_install'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extensions ['colcon_pkg']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extension 'colcon_pkg'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extensions ['colcon_meta']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extension 'colcon_meta'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extensions ['ros']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extension 'ros'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extensions ['cmake', 'python']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extension 'cmake'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extension 'python'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extensions ['python_setup_py']
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/docs/img) by extension 'python_setup_py'
+[0.149s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/dreamerv3) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/dreamerv3) by extension 'ignore'
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(src/cyberrunner/dreamerv3) ignored
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extension 'ignore'
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extension 'ignore_ament_install'
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extensions ['colcon_pkg']
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extension 'colcon_pkg'
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extensions ['colcon_meta']
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extension 'colcon_meta'
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extensions ['ros']
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extension 'ros'
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extensions ['cmake', 'python']
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extension 'cmake'
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extension 'python'
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extensions ['python_setup_py']
+[0.150s] colcon.colcon_core.package_identification Level 1 _identify(tools) by extension 'python_setup_py'
+[0.150s] colcon.colcon_core.package_discovery Level 1 discover_packages(recursive) using defaults
+[0.150s] colcon.colcon_core.package_discovery Level 1 discover_packages(ignore) discover
+[0.150s] colcon.colcon_core.package_discovery Level 1 discover_packages(ignore) using defaults
+[0.150s] colcon.colcon_core.package_discovery Level 1 discover_packages(path) discover
+[0.150s] colcon.colcon_core.package_discovery Level 1 discover_packages(path) using defaults
+[0.161s] colcon.colcon_core.package_selection INFO Skipping not selected package 'cyberrunner_camera' in 'src/cyberrunner/cyberrunner_camera'
+[0.161s] colcon.colcon_core.package_selection INFO Skipping not selected package 'cyberrunner_dynamixel' in 'src/cyberrunner/cyberrunner_dynamixel'
+[0.161s] colcon.colcon_core.package_selection INFO Skipping not selected package 'cyberrunner_state_estimation' in 'src/cyberrunner/cyberrunner_state_estimation'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.161s] colcon.colcon_core.verb DEBUG Building package 'cyberrunner_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tbt589/cyberrunner_local_ws/build/cyberrunner_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces', 'merge_install': False, 'path': '/home/tbt589/cyberrunner_local_ws/src/cyberrunner/cyberrunner_interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_dreamer' build argument 'cmake_args' from command line to 'None'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_dreamer' build argument 'cmake_target' from command line to 'None'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_dreamer' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_dreamer' build argument 'cmake_clean_cache' from command line to 'False'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_dreamer' build argument 'cmake_clean_first' from command line to 'False'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_dreamer' build argument 'cmake_force_configure' from command line to 'False'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_dreamer' build argument 'ament_cmake_args' from command line to 'None'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_dreamer' build argument 'catkin_cmake_args' from command line to 'None'
+[0.161s] colcon.colcon_core.verb Level 5 set package 'cyberrunner_dreamer' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.161s] colcon.colcon_core.verb DEBUG Building package 'cyberrunner_dreamer' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tbt589/cyberrunner_local_ws/build/cyberrunner_dreamer', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_dreamer', 'merge_install': False, 'path': '/home/tbt589/cyberrunner_local_ws/src/cyberrunner/cyberrunner_dreamer', 'symlink_install': True, 'test_result_base': None}
+[0.161s] colcon.colcon_core.executor INFO Executing jobs using 'parallel' executor
+[0.164s] colcon.colcon_parallel_executor.executor.parallel DEBUG run_until_complete
+[0.164s] colcon.colcon_ros.task.ament_cmake.build INFO Building ROS package in '/home/tbt589/cyberrunner_local_ws/src/cyberrunner/cyberrunner_interfaces' with build type 'ament_cmake'
+[0.164s] colcon.colcon_cmake.task.cmake.build INFO Building CMake package in '/home/tbt589/cyberrunner_local_ws/src/cyberrunner/cyberrunner_interfaces'
+[0.166s] colcon.colcon_core.plugin_system INFO Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.166s] colcon.colcon_core.shell INFO Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.166s] colcon.colcon_core.shell DEBUG Skip shell extension 'dsv' for command environment
+[0.173s] colcon.colcon_core.event_handler.log_command DEBUG Invoking command in '/home/tbt589/cyberrunner_local_ws/build/cyberrunner_interfaces': CMAKE_PREFIX_PATH=/home/tbt589/micromamba/envs/cyberrunner_ros CONDA_PROMPT_MODIFIER=(cyberrunner_ros) /home/tbt589/micromamba/envs/cyberrunner_ros/bin/cmake /home/tbt589/cyberrunner_local_ws/src/cyberrunner/cyberrunner_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces
+[6.072s] colcon.colcon_core.event_handler.log_command DEBUG Invoked command in '/home/tbt589/cyberrunner_local_ws/build/cyberrunner_interfaces' returned '1': CMAKE_PREFIX_PATH=/home/tbt589/micromamba/envs/cyberrunner_ros CONDA_PROMPT_MODIFIER=(cyberrunner_ros) /home/tbt589/micromamba/envs/cyberrunner_ros/bin/cmake /home/tbt589/cyberrunner_local_ws/src/cyberrunner/cyberrunner_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces
+[6.084s] colcon.colcon_core.environment Level 1 create_environment_scripts_only(cyberrunner_interfaces)
+[6.085s] colcon.colcon_core.environment Level 1 checking '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces' for CMake module files
+[6.085s] colcon.colcon_core.environment Level 1 checking '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces' for CMake config files
+[6.086s] colcon.colcon_core.environment Level 1 checking '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces/bin'
+[6.086s] colcon.colcon_core.environment Level 1 checking '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces/lib/pkgconfig/cyberrunner_interfaces.pc'
+[6.087s] colcon.colcon_core.environment Level 1 checking '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces/lib/python3.11/site-packages'
+[6.087s] colcon.colcon_core.environment Level 1 checking '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces/bin'
+[6.087s] colcon.colcon_core.shell INFO Creating package script '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces/share/cyberrunner_interfaces/package.ps1'
+[6.088s] colcon.colcon_core.shell INFO Creating package descriptor '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces/share/cyberrunner_interfaces/package.dsv'
+[6.088s] colcon.colcon_core.shell INFO Creating package script '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces/share/cyberrunner_interfaces/package.sh'
+[6.088s] colcon.colcon_core.shell INFO Creating package script '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces/share/cyberrunner_interfaces/package.bash'
+[6.089s] colcon.colcon_core.shell INFO Creating package script '/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces/share/cyberrunner_interfaces/package.zsh'
+[6.089s] colcon.colcon_core.environment Level 1 create_file_with_runtime_dependencies(/home/tbt589/cyberrunner_local_ws/install/cyberrunner_interfaces/share/colcon-core/packages/cyberrunner_interfaces)
+[6.099s] colcon.colcon_parallel_executor.executor.parallel DEBUG closing loop
+[6.099s] colcon.colcon_parallel_executor.executor.parallel DEBUG loop closed
+[6.099s] colcon.colcon_parallel_executor.executor.parallel DEBUG run_until_complete finished with '1'
+[6.100s] colcon.colcon_core.event_reactor DEBUG joining thread
+[6.100s] colcon.colcon_core.event_reactor DEBUG joined thread
+[6.100s] colcon.colcon_core.shell INFO Creating prefix script '/home/tbt589/cyberrunner_local_ws/install/local_setup.ps1'
+[6.101s] colcon.colcon_core.shell INFO Creating prefix util module '/home/tbt589/cyberrunner_local_ws/install/_local_setup_util_ps1.py'
+[6.101s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/tbt589/cyberrunner_local_ws/install/setup.ps1'
+[6.102s] colcon.colcon_core.shell INFO Creating prefix script '/home/tbt589/cyberrunner_local_ws/install/local_setup.sh'
+[6.102s] colcon.colcon_core.shell INFO Creating prefix util module '/home/tbt589/cyberrunner_local_ws/install/_local_setup_util_sh.py'
+[6.102s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/tbt589/cyberrunner_local_ws/install/setup.sh'
+[6.104s] colcon.colcon_core.shell INFO Creating prefix script '/home/tbt589/cyberrunner_local_ws/install/local_setup.bash'
+[6.104s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/tbt589/cyberrunner_local_ws/install/setup.bash'
+[6.104s] colcon.colcon_core.shell INFO Creating prefix script '/home/tbt589/cyberrunner_local_ws/install/local_setup.zsh'
+[6.105s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/tbt589/cyberrunner_local_ws/install/setup.zsh'

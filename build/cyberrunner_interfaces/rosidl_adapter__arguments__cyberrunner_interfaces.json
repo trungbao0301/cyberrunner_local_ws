@@ -1,0 +1,9 @@
+{
+  "package_name": "cyberrunner_interfaces",
+  "non_idl_tuples": [
+    "/home/tbt589/cyberrunner_local_ws/src/cyberrunner/cyberrunner_interfaces:msg/DynamixelVel.msg",
+    "/home/tbt589/cyberrunner_local_ws/src/cyberrunner/cyberrunner_interfaces:msg/StateEstimate.msg",
+    "/home/tbt589/cyberrunner_local_ws/src/cyberrunner/cyberrunner_interfaces:msg/StateEstimateSub.msg",
+    "/home/tbt589/cyberrunner_local_ws/src/cyberrunner/cyberrunner_interfaces:srv/DynamixelReset.srv"
+  ]
+}
